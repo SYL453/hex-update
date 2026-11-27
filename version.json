@@ -1,10 +1,10 @@
 {
-  "versionCode": 124,
-  "versionName": "4.03",
+  "versionCode": 126,
+  "versionName": "4.05",
   "channel": "official",
   "force": false,
-  "title": "Hex 更新到 4.03",
-  "notes": "· 新增开源扩展层：custom/ 个人定制目录（更新不覆盖）\n· 新增构建通道锁：official / custom 互不串台\n· 新增 HEX_HOOKS 扩展点：onBoot / onRender / onMessage / onTheme / registerApp\n· 构建脚本支持打包 custom/ 与注入通道号\n· 4.02 的全部内容（购物/外卖重做、电话改版、设置搜索修复）",
+  "title": "Hex 更新到 4.05",
+  "notes": "· 角色视角生图 v1：照片改为「角色拍给你看的东西」，与回复共用同一套上下文\n· 三种视角：所见 POV / 自拍 / 对拍，按关系与场景自动选择\n· 分层提示词：视角 + 画面 + 光线(按时间) + 情绪(按心情) + 世界书视觉约束 + 风格\n· 5 种风格预设（写实胶片 / 日系 / 电影感 / 水彩 / 动漫）+ 自定义后缀\n· 触发改为模型语义判定（[[IMG:视角|画面]]），关键词只作兜底\n· 自动触发冷却可调（1~30 分钟）\n· MiniMax 接入修复：接口地址可填，401 自动在 .chat / .io 间切换",
   "apkUrl": "https://syl453.github.io/hex-update/Hex.apk",
   "size": 608358
 }
